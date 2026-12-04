@@ -7,6 +7,9 @@ author_profile: true
 
 ## Journal Publications
 
+A. Mondal, C. Woo, A. Yang, S. Chen, L. Gu and F. Aflatouni, “An optically powered and controlled gate driver for SiC MOSFETs in 180 nm BCD technology,” *IEEE Solid-State Circuits Letters*, accepted for publication, 2026.  
+[PDF](https://drive.google.com/file/d/1wBV9qhtNT5_yCuKl7Uqmry_kOee5641b/view?usp=drivesdk) · [DOI](https://doi.org/10.1109/LSSC.2026.3761359)
+
 L. Gu, V. Gao, A. Yang, T. Chen and J. Rivas-Davila, “Design Considerations for Multimegahertz Resonant Inductive Power Transfer,” *IEEE Journal of Emerging and Selected Topics in Power Electronics*, vol. 13, no. 4, pp. 4336-4347, Aug. 2025.  
 [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10833657) · [DOI](https://doi.org/10.1109/JESTPE.2025.3527396)
 
