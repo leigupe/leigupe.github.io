@@ -24,7 +24,6 @@ A formal third-person [bio](/bio/) is also available.
 - Gyu Cheol Lim, postdoctoral scholar
 - Harrisen Richards, undergraduate researcher
 - Penelope Anema, Ph.D. student
-- Sida Chen, Ph.D. student
 - Xiang Li, Ph.D. student
 
 ## Alumni
@@ -53,7 +52,7 @@ We expect to recruit highly motivated Ph.D. students for Fall 2027. Prospective 
 
 <img src="/images/aobo_compel2.jpg" alt="Aobo Yang presenting at IEEE COMPEL 2025" width="300" loading="lazy"/> <img src="/images/cam_compel2.jpg" alt="Cameron Woo presenting at IEEE COMPEL 2025" width="300" loading="lazy"/>
 
-[June 2025] Congratulations to Victor, Aobo, and Sida for receiving the [IEEE ITEC+ 2025 Best Student Paper Award](https://itec-conf.com/) for their paper, “Analysis and Comparison of Compensation Networks for Multi-Megahertz Inductive Power Transfer.” [#ITEC25_Gao](https://ieeexplore.ieee.org/document/11097953)
+[June 2025] Our paper “Analysis and Comparison of Compensation Networks for Multi-Megahertz Inductive Power Transfer” won the [IEEE ITEC+ 2025 Best Student Paper Award](https://itec-conf.com/). [#ITEC25_Gao](https://ieeexplore.ieee.org/document/11097953)
 
 [June 2025] We received [the NSF CAREER Award](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2442316&HistoricalAwards=false). 
 
